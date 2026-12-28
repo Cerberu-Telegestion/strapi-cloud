@@ -8,7 +8,7 @@
     "description": ""
   },
   "options": {
-    "draftAndPublish": false
+    "draftAndPublish": true
   },
   "pluginOptions": {
     "i18n": {
@@ -40,10 +40,23 @@
       },
       "type": "date"
     },
+    "end_date": {
+      "pluginOptions": {
+        "i18n": {
+          "localized": false
+        }
+      },
+      "type": "date"
+    },
     "poi": {
       "type": "relation",
       "relation": "oneToOne",
       "target": "api::poi.poi"
+    },
+    "city": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::city.city"
     },
     "image": {
       "type": "media",
