@@ -20,6 +20,7 @@
   "description": "A Strapi application",
   "scripts": {
     "develop": "strapi develop",
+    "develop:node22": "bash scripts/develop-node22.sh",
     "start": "strapi start",
     "build": "strapi build",
     "strapi": "strapi"
