@@ -52,7 +52,7 @@ export interface SharedRichText extends Struct.ComponentSchema {
 }
 
 declare module '@strapi/strapi' {
-  export module Public {
+  export namespace Public {
     export interface ComponentSchemas {
       'shared.location-feature': SharedLocationFeature;
       'shared.long-stay-zone-type': SharedLongStayZoneType;
